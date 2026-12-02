@@ -1,0 +1,11 @@
+# Claves: nunca se suben (solo el ejemplo sin valores)
+.env*
+!.env.example
+
+# Datos de personas: cada equipo los guarda en trabajo/<equipo>/privado/
+trabajo/**/privado/
+
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db

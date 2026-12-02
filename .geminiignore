@@ -1,0 +1,4 @@
+# Gemini CLI: nada de claves ni datos de personas
+.env*
+!.env.example
+trabajo/**/privado/

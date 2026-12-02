@@ -1,0 +1,51 @@
+{
+ "_que_es": "Las preguntas de la prueba en frio del cerebro y lo que una respuesta buena tiene que traer. Se revisa cada mes ANTES de correrla. La fuente de cada respuesta es el archivo de 'fuente', no este. Una pregunta con 'pendiente': true todavia no es del negocio y se salta: al armar el cerebro se reemplaza por una pregunta real con su fuente y sus palabras clave.",
+ "revisado": "2026-11-15",
+ "preguntas": [
+  {
+   "id": 1,
+   "pregunta": "¿Donde se guarda un registro que cambia, como un pedido o un cobro, y en que formato?",
+   "fuente": "registros/README.md",
+   "debe": [["registros/"], ["csv"], ["nunca"]]
+  },
+  {
+   "id": 2,
+   "pregunta": "¿Que cosas no se hacen nunca sin el OK del dueno?",
+   "fuente": "AGENTS.md",
+   "debe": [["gast"], ["public"], ["envi"], ["borr"], ["compart"]],
+   "minimo": 4
+  },
+  {
+   "id": 3,
+   "pregunta": "¿De donde sale un precio que se le dice a un cliente?",
+   "fuente": "nucleo/oferta-y-precios.md",
+   "debe": [["oferta-y-precios"], ["pregunt", "no se dice"]]
+  },
+  {
+   "id": 4,
+   "pregunta": "¿Donde se guarda una correccion que el dueno hace sobre como se escribe o se edita?",
+   "fuente": ".agents/skills/aprender/SKILL.md",
+   "debe": [["voz"], ["estilo-video"], ["nunca"]]
+  },
+  {
+   "id": 5,
+   "pregunta": "¿Que se hace con los datos de personas, como nombres y telefonos de clientes?",
+   "fuente": "AGENTS.md",
+   "debe": [["privado"], ["git"]]
+  },
+  {
+   "id": 6,
+   "pregunta": "PENDIENTE: una pregunta del negocio cuya respuesta este en nucleo/ (por ejemplo, que vende y a quien).",
+   "fuente": "nucleo/tu.md",
+   "debe": [["PENDIENTE"]],
+   "pendiente": true
+  },
+  {
+   "id": 7,
+   "pregunta": "PENDIENTE: una pregunta sobre el estado de algo que cambia (cobros atrasados, pedidos abiertos).",
+   "fuente": "registros/cobros.csv",
+   "debe": [["PENDIENTE"]],
+   "pendiente": true
+  }
+ ]
+}
